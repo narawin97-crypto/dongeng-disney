@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head><link rel="icon" href="img/icon.jpeg">
+<link rel="apple-touch-icon" href="img/icon.jpeg">
+<meta charset="UTF-8">
+<title>Disney Fairy Tale</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="topbar">
+<h2>📖 Disney Fairy Tale</h2>
+</div>
+
+<div class="search">
+<input type="text" id="searchInput" placeholder="Cari dongeng..." onkeyup="searchStory()">
+</div>
+
+<div class="grid">
+
+<a href="cinderella.html" class="card">
+<img src="img/cinderella.jpg">
+<p>Cinderella</p>
+</a>
+
+<a href="moana.html" class="card">
+<img src="img/moana.jpg">
+<p>Moana</p>
+</a>
+
+<a href="frozen.html" class="card">
+<img src="img/frozen.jpg">
+<p>Frozen</p>
+</a>
+
+<a href="snowwhite.html" class="card">
+<img src="img/snowwhite.jpg">
+<p>Snow White</p>
+</a>
+
+<a href="rapunzel.html" class="card">
+<img src="img/rapunzel.jpg">
+<p>Rapunzel</p>
+</a>
+
+<a href="bandb.html" class="card">
+<img src="img/bandb.jpg">
+<p>Beauty and The Beast</p>
+</a>
+
+<a href="mulan.html" class="card">
+<img src="img/mulan.jpg">
+<p>Mulan</p>
+</a>
+
+<a href="tlk.html" class="card">
+<img src="img/tlk.jpg">
+<p>The Lion King</p>
+</a>
+
+<a href="peterpan.html" class="card">
+<img src="img/peterpan.jpg">
+<p>Peter Pan</p>
+</a>
+
+<a href="sleepingbeauty.html" class="card">
+<img src="img/sleepingbeauty.png">
+<p>Sleeping Beauty</p>
+</a>
+
+<a href="pinokio.html" class="card">
+<img src="img/pinokio.jpeg">
+<p>Pinokio</p>
+</a>
+
+</div>
+<script>
+function searchStory(){
+let input = document.getElementById("searchInput").value.toLowerCase();
+let cards = document.querySelectorAll(".card");
+
+cards.forEach(function(card){
+let text = card.innerText.toLowerCase();
+
+if(text.includes(input)){
+card.style.display="";
+}else{
+card.style.display="none";
+}
+});
+}
+</script>
+
+</body>
+</html>
